@@ -1,36 +1,10 @@
-# HELP.md - оставляем, это полезный файл
-# target/ - уже есть ✓
-# .mvn/wrapper/maven-wrapper.jar - уже есть ✓
-
-# ================================
-# Maven
-# ================================
+HELP.md
 target/
-!.mvn/wrapper/maven-wrapper.properties
 .mvn/wrapper/maven-wrapper.jar
-pom.xml.tag
-pom.xml.releaseBackup
-pom.xml.versionsBackup
-pom.xml.next
-release.properties
-dependency-reduced-pom.xml
-buildNumber.properties
-.mvn/timing.properties
-.mvn/wrapper/maven-wrapper.jar
-**/maven-wrapper.jar
-**/.mvn/wrapper/maven-wrapper.properties
+!**/src/main/**/target/
+!**/src/test/**/target/
 
-# ================================
-# IDE
-# ================================
-## IntelliJ IDEA
-.idea/
-*.iws
-*.iml
-*.ipr
-out/
-
-## Eclipse
+### STS ###
 .apt_generated
 .classpath
 .factorypath
@@ -38,144 +12,22 @@ out/
 .settings
 .springBeans
 .sts4-cache
-.metadata/
-bin/
-tmp/
-*.tmp
-*.bak
-*.swp
-*~.nib
-local.properties
-.settings/
-.loadpath
-.recommenders
-**/.metadata/
-**/bin/
-**/tmp/
 
-## NetBeans
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
 /nbproject/private/
 /nbbuild/
 /dist/
 /nbdist/
 /.nb-gradle/
 build/
-
-## VS Code
-.vscode/
-
-# ================================
-# Build tools
-# ================================
-## Gradle (если перейдете)
-.gradle/
-build/
-!gradle/wrapper/gradle-wrapper.jar
 !**/src/main/**/build/
 !**/src/test/**/build/
 
-## Ant
-ant/
-
-# ================================
-# Логи и дампы
-# ================================
-*.log
-logs/
-**/logs/
-*.pid
-*.seed
-*.pid.lock
-*.hprof
-heapdump.hprof
-
-# ================================
-# Базы данных
-# ================================
-*.db
-*.sql
-*.sqlite
-*.h2.db
-
-# ================================
-# Системные файлы
-# ================================
-## macOS
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-
-## Windows
-Thumbs.db
-ehthumbs.db
-Desktop.ini
-*.lnk
-
-## Linux
-*~
-
-# ================================
-# Документация
-# ================================
-## Javadoc
-**/javadoc/
-
-## Сгенерированная документация
-docs/api/
-site/
-
-# ================================
-# Прочее
-# ================================
-## Временные файлы
-*.tmp
-*.temp
-*.orig
-*.rej
-
-## Файлы coverage
-*.gcda
-*.gcno
-*.lcov
-
-## Файлы профилирования
-*.pid
-*.pgid
-
-## Файлы пакетов
-*.rar
-*.7z
-*.tar.gz
-*.zip
-
-## Файлы окружения
-.env
-.env.local
-.env.*.local
-
-## Docker
-docker-compose*.yml
-*.dockerfile
-**/docker-compose.*.yml
-
-## Файлы запуска
-*.exe
-*.bat
-*.cmd
-*.sh
-*.ps1
-
-# ================================
-# Исключения (не игнорировать)
-# ================================
-!**/src/main/**/target/
-!**/src/test/**/target/
-!gradle/wrapper/gradle-wrapper.jar
-!.mvn/wrapper/maven-wrapper.properties
-!**/src/main/resources/**/*.properties
-!**/src/main/resources/**/*.yml
-!**/src/main/resources/**/*.xml
+### VS Code ###
+.vscode/
